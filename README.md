@@ -9,9 +9,9 @@ The CMDB contained outdated and inaccurate configuration item (CI) data, making 
 
 ServiceNow Developer focused on CMDB data quality and governance.
 
-## What I Built
+## What We Built
 
-I supported CMDB cleanup by normalizing CI data, mapping relationships between assets, applications, and services, and enforcing lifecycle rules.
+We supported CMDB cleanup by normalizing CI data, mapping relationships between assets, applications, and services, and enforcing lifecycle rules.
 
 ## Tools Used
 
@@ -29,9 +29,9 @@ Reports & Audits
 
 Data came from multiple sources, ownership was unclear, and updates were often manual or inconsistent.
 
-## How I Solved It
+## How We Solved It
 
-I helped define ownership rules, automated validations, and implemented regular audits to identify missing or incorrect data.
+We helped define ownership rules, automated validations, and implemented regular audits to identify missing or incorrect data.
 
 ## Outcome
 
